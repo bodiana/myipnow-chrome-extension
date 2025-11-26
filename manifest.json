@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "MyIPNow – IP & Network Tools",
+  "description": "Quickly access IP lookup, DNS lookup, WHOIS, blacklist checks, speed tests, and password generation from MyIPNow.net.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MyIPNow – Instant Network Toolkit",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": []
+}
